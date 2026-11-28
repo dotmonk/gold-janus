@@ -10,6 +10,30 @@ _(none)_
 
 ## Done
 
+### Phase: Bump janus-elements peer pin to 9860bad — Done (2026-11-28)
+
+**Goal:** Point the optional `janus-elements` peer (and the README install line) at
+`9860bad91faa4ae29327705a7aff20c671ed383b`: RichTextarea `onUpload`, plus
+RichTextarea registering `ChevronIcon` for deep imports. Requested by the user.
+
+**Steps:**
+- [x] Baseline `npm run check`
+- [x] Update `package.json` peer pin, README install SHA and the `package-lock.json`
+      peer entry
+- [x] Re-run `npm run check`; close out
+
+**Done when:** peer, README and lock pin `9860bad…` (GitHub HEAD of janus-elements
+`patriarch` at bump time), and `npm run check` passes.
+
+**Validation:**
+- Before: `npm run check`: tsc clean, 64 tests pass.
+- After the pin to `9860bad91faa4ae29327705a7aff20c671ed383b`: the same, 64 pass.
+
+**Hardening findings:** none (pin only).
+
+**Limitations:** the suite does not install or exercise the peer. Consumers must
+reinstall to pick up the new SHA.
+
 ### Phase: Bump janus-elements peer pin — Done (2026-11-20)
 
 **Goal:** Point the optional `janus-elements` peer (and README install line) at the

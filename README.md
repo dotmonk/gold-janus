@@ -11,7 +11,7 @@ Zero decorators, zero codegen CLI. Define functions — get a client.
 
 ```sh
 npm install github:dotmonk/gold-janus
-npm install github:dotmonk/janus-elements#09fb3f33aaf4b713635a4c2124282fb121c49157
+npm install github:dotmonk/janus-elements#9860bad91faa4ae29327705a7aff20c671ed383b
 ```
 
 > Requires [`tsx`](https://github.com/privatenumber/tsx) to run TypeScript
